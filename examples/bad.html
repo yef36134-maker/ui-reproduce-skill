@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>bad</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, "PingFang SC", sans-serif; color: #111318; }
+  .hero { position: relative; width: 1440px; height: 360px; background: #fff; }
+  .title { position: absolute; left: 120px; top: 96px; width: 640px; margin: 0;
+           font-size: 40px; font-weight: 500; line-height: 56px; letter-spacing: -0.02em; color: #111318; }
+  .title small { display: block; font-size: 15px; font-weight: 400; line-height: 24px; color: #6B7280; }
+  .cta { position: absolute; left: 120px; top: 220px; width: 120px; height: 40px;
+         display: flex; align-items: center; justify-content: center;
+         background: #0B8F4E; border-radius: 8px;
+         font-size: 14px; font-weight: 600; line-height: 40px; color: #fff; }
+  .copy { position: absolute; left: 260px; top: 216px; width: 88px; height: 40px;
+          display: flex; align-items: center; justify-content: center;
+          background: #F2F4F3; border-radius: 8px; border: 0;
+          font-family: inherit; font-size: 14px; font-weight: 600; line-height: 40px; color: #111318; cursor: pointer; }
+  .share { position: absolute; left: 368px; top: 216px; width: 72px; height: 40px;
+           border: 0; border-radius: 8px; background: #F2F4F3; font-family: inherit;
+           font-size: 14px; font-weight: 600; color: #111318; cursor: pointer; }
+  .icon { position: absolute; left: 1180px; top: 96px; width: 96px; height: 96px; }
+  .extra { position: absolute; left: 120px; top: 300px; font-size: 12px; color: #999; }
+</style>
+</head>
+<body>
+  <section class="hero" data-rid="hero">
+    <h1 class="title" data-rid="hero-title">开始使用 Agent Runtime<small>从问题定义到可运行交付</small></h1>
+    <div class="cta" data-rid="hero-cta">查看文档</div>
+    <button class="share" data-rid="share-btn">分享</button>
+    <img class="icon" data-rid="hero-icon" src="assets/agent.png" alt="Agent">
+    <p class="extra" data-rid="extra-note">AI 自己加的说明</p>
+  </section>
+  <button class="copy" data-rid="copy-btn">复制</button>
+</body>
+</html>
