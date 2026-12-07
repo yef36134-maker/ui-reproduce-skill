@@ -1,0 +1,143 @@
+{
+  "viewport": 1440,
+  "fonts": [
+    "Inter"
+  ],
+  "assets": {
+    "icon-agent": {
+      "file": "assets/agent.svg",
+      "format": "svg",
+      "animated": true
+    }
+  },
+  "elements": [
+    {
+      "id": "hero",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 360
+      }
+    },
+    {
+      "id": "hero-title",
+      "parent": "hero",
+      "tag": "h1",
+      "box": {
+        "x": 120,
+        "y": 96,
+        "w": 640,
+        "h": 56
+      },
+      "text": {
+        "content": "开始使用 Agent Runtime",
+        "size": 40,
+        "weight": 600,
+        "lineHeight": 56,
+        "letterSpacing": "-0.02em",
+        "color": "#111318"
+      }
+    },
+    {
+      "id": "hero-sub",
+      "parent": "hero",
+      "tag": "p",
+      "box": {
+        "x": 120,
+        "y": 168,
+        "w": 560,
+        "h": 24
+      },
+      "text": {
+        "content": "从问题定义到可运行交付",
+        "size": 16,
+        "weight": 400,
+        "lineHeight": 24,
+        "color": "#6B7280"
+      }
+    },
+    {
+      "id": "hero-cta",
+      "parent": "hero",
+      "tag": "button",
+      "box": {
+        "x": 120,
+        "y": 216,
+        "w": 120,
+        "h": 40
+      },
+      "text": {
+        "content": "查看文档",
+        "size": 14,
+        "weight": 600,
+        "lineHeight": 40,
+        "color": "#FFFFFF"
+      },
+      "style": {
+        "radius": 8,
+        "background": "#0A8F4D"
+      }
+    },
+    {
+      "id": "copy-btn",
+      "parent": "hero",
+      "tag": "button",
+      "box": {
+        "x": 260,
+        "y": 216,
+        "w": 88,
+        "h": 40
+      },
+      "text": {
+        "content": "复制",
+        "size": 14,
+        "weight": 600,
+        "lineHeight": 40,
+        "color": "#111318"
+      },
+      "style": {
+        "radius": 8,
+        "background": "#F2F4F3"
+      }
+    },
+    {
+      "id": "hero-icon",
+      "parent": "hero",
+      "tag": "img",
+      "box": {
+        "x": 1180,
+        "y": 96,
+        "w": 96,
+        "h": 96
+      },
+      "asset": "icon-agent"
+    }
+  ],
+  "behaviors": [
+    {
+      "id": "hero-cta",
+      "action": "click",
+      "expect": {
+        "rid": "toast",
+        "visible": true
+      }
+    },
+    {
+      "id": "copy-btn",
+      "action": "click",
+      "expect": {
+        "rid": "toast",
+        "visible": true
+      }
+    },
+    {
+      "id": "copy-btn",
+      "action": "click",
+      "expect": {
+        "rid": "copy-btn",
+        "text": "已复制"
+      }
+    }
+  ]
+}
